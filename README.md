@@ -2,7 +2,7 @@
 
 **Aditya Dhanawade** · B.Tech CSE
 
-A UI/UX case study submitted to the Zuntra UI/UX Design Awards 2026 design competition (Digital Health Guardian theme). Covers the full process solo: research, flow design, a working Figma prototype, and two rounds of usability testing.
+A UI/UX case study submitted to the Zuntra UI/UX Design Awards 2026 competition (Digital Health Guardian theme). Covers the full process solo: research, flow design, a working Figma prototype, and two rounds of usability testing.
 
 Health apps assume the patient is the user. For a large share of elderly care, that's wrong: the person actually managing an aging parent's health is usually an adult child, often remote, often splitting the work with siblings, coordinating medicines and appointments through WhatsApp threads and memory. This project designs for that person instead, scoped to one journey: managing a parent's medication and appointments from a distance, with a sibling, under one hard constraint. The parent can see the entire interface. That's a design rule, not a settings toggle, and if a decision can't survive the parent seeing it, it's the wrong decision.
 
